@@ -9,8 +9,10 @@
   "description": "",
   "devDependencies": {
     "@playwright/test": "^1.45.1",
-    "@stark-ci/playwright": "^1.0.0",
-    "@types/node": "^20.14.10",
-    "dotenv": "^16.4.5"
+    "@stark-ci/playwright": "^2.0.0",
+    "@tsconfig/node24": "^24.0.4",
+    "@types/node": "^24.13.3",
+    "dotenv": "^16.4.5",
+    "typescript": "^7.0.2"
   }
 }
