@@ -2,17 +2,22 @@
   "name": "e2e-testing-playwright",
   "version": "1.0.0",
   "main": "index.js",
-  "scripts": {},
+  "scripts": {
+    "test": "playwright test"
+  },
   "keywords": [],
   "author": "",
   "license": "MIT",
   "description": "",
   "devDependencies": {
-    "@playwright/test": "^1.45.1",
-    "@stark-ci/playwright": "^2.0.0",
-    "@tsconfig/node24": "^24.0.4",
-    "@types/node": "^24.13.3",
-    "dotenv": "^16.4.5",
+    "@playwright/test": "^1.66.0",
+    "@stark-lab-inc/playwright": "^3.2.0",
+    "@tsconfig/node24": "^24.0.6",
+    "@types/node": "^24.19.5",
+    "dotenv": "^18.0.10",
     "typescript": "^7.0.2"
+  },
+  "engines": {
+    "node": ">=24"
   }
 }
